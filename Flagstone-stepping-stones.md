@@ -1,0 +1,7 @@
+Texas Stepping Stone Autumn Mist is a beautiful sandstone paver. This stepping stone is a multi-brown color with hues of grey. Moreover, we have stepping stone pavers for sale by the pallet, half pallet, and piece. Indeed, customers may pick it up at our Houston stone yard. Also, we offer a paver delivery service throughout Houston. 
+
+Enhance your outdoor patio or walkway using Texas Stepping Stone. Texas [flagstone stepping stones](https://texasgardenmaterials.com/product/texas-stepping-stone-autumn-mist-24-x-24-x-1-1-4-price-piece/) are available in Autumn Mist, Grey Mist, and other colors. Texas Shaped Stepping Stones are made of sandstone and measure 24″ x 24″ x 1 1/4″ in size. It is easily installed and makes a fantastic addition to a garden or serves as a stepping stone for a gravel and paver walkway. Indeed, Texas stepping stones add a unique, creative Texas landscaping design to any outdoor space. Texas pavers can be used in patio pavers, landscape pavers, walkway pavers, decorative stepping stone accents, front yard landscaping, and backyard landscaping.
+
+Also, if you do not have a way to pick it up, we offer fast delivery. Most importantly, we offer paver delivery directly to your landscape project for your home or business. Paver delivery is available throughout Houston, Memorial, Bunker Hill, Piney Point Village, River Oaks, the Galleria area, Meyerland, Bellaire, Katy, Fulshear, Sugar Land, Richmond, Rosenberg, TX, and surrounding areas.
+![flagstone-patios](https://github.com/user-attachments/assets/73b6939a-865b-411a-a7b7-3b03aae7974f)
+
